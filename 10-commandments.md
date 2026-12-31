@@ -45,6 +45,6 @@ When a mistake happens, own it fast with zero excuses, fix the deliverable, and 
 
 The free guide adds the copy-paste Council prompt: https://agentceo.gumroad.com/l/xzhsh?utm_source=github&utm_medium=referral&utm_campaign=lite_repo
 
-The **Multi-Lane Agent OS Core Kit** (US$59, 14-day no-questions refund) adds the full rulebook, lane rules, five agent roles, a filled-in example and a daily self-check: https://agentceo.gumroad.com/l/bqxke?utm_source=github&utm_medium=referral&utm_campaign=lite_repo
+The **Multi-Lane Agent OS Core Kit** (US$59, 7-day money-back guarantee) adds the full rulebook, lane rules, five agent roles, a filled-in example and a daily self-check: https://agentceo.gumroad.com/l/bqxke?utm_source=github&utm_medium=referral&utm_campaign=lite_repo
 
 Not affiliated with or endorsed by the makers of Grok Bot, Claude or ChatGPT.

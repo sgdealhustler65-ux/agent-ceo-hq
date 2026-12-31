@@ -7,7 +7,7 @@ These are the 10 free rules I give every agent across my three businesses. They 
 ## Start here
 - [10-commandments.md](10-commandments.md): the 10 rules, ready to paste into your agents.
 - Free guide, with the copy-paste Council prompt for hard decisions: https://agentceo.gumroad.com/l/xzhsh?utm_source=github&utm_medium=referral&utm_campaign=lite_repo
-- Full kit, Multi-Lane Agent OS Core Kit (US$59, 14-day no-questions refund): https://agentceo.gumroad.com/l/bqxke?utm_source=github&utm_medium=referral&utm_campaign=lite_repo
+- Full kit, Multi-Lane Agent OS Core Kit (US$59, 7-day money-back guarantee): https://agentceo.gumroad.com/l/bqxke?utm_source=github&utm_medium=referral&utm_campaign=lite_repo
 
 ## How to use
 1. Copy `10-commandments.md`.
