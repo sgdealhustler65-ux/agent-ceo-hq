@@ -1,6 +1,6 @@
 # The 10 Commandments for Your AI Agent Team
 
-The 10 free rules I give every agent across my three businesses. Plain Markdown: copy them into Grok Bot, Claude or ChatGPT as shared instructions.
+The 10 free rules I give every agent across my five businesses. Plain Markdown: copy them into Grok Bot, Claude or ChatGPT as shared instructions.
 
 **Free guide (rules + Council prompt):** https://agentceo.gumroad.com/l/xzhsh?utm_source=github&utm_medium=referral&utm_campaign=lite_repo
 **Full kit:** https://agentceo.gumroad.com/l/bqxke?utm_source=github&utm_medium=referral&utm_campaign=lite_repo

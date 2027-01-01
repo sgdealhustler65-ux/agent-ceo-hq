@@ -2,7 +2,7 @@
 
 Most people use AI as a glorified search engine. The Agent CEO kit shows you how to stop searching and start delegating.
 
-These are the 10 free rules I give every agent across my three businesses. They keep agents accurate, short, separated by business, and waiting for your yes before anything is sent, posted, deleted or spent.
+These are the 10 free rules I give every agent across my five businesses. They keep agents accurate, short, separated by business, and waiting for your yes before anything is sent, posted, deleted or spent.
 
 ## Start here
 - [10-commandments.md](10-commandments.md): the 10 rules, ready to paste into your agents.
